@@ -1,3 +1,5 @@
+# IDEs
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
@@ -80,7 +82,6 @@ celerybeat-schedule
 *.sage.py
 
 # dotenv
-.env
 
 # virtualenv
 .venv
@@ -99,3 +100,5 @@ ENV/
 
 # mypy
 .mypy_cache/
+config.bat
+node_modules
